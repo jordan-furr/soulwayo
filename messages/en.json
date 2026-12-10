@@ -8,6 +8,7 @@
     "cacao": "Cacao",
     "cacaoMeditation": "Cacao Meditation",
     "cacaoMarket": "Cacao Market",
+    "breathwork": "Breathwork",
     "shop": "Shop",
     "about": "About",
     "contact": "Contact",
@@ -123,6 +124,14 @@
       "closingLine1": "To your body.",
       "closingLine2": "To your breath.",
       "closingLine3": "To your life."
+    },
+    "breathworkStrip": {
+      "eyebrow": "New · Online breathwork & coaching",
+      "title": "Breathe together. Feel together. Grow together.",
+      "body": "60 minutes, live online with Sarah & Johannes, booked whenever it fits your life. Join on your own, as a couple, with your family or with friends, from anywhere in the world.",
+      "details": "From CHF 39 · Freely bookable · Gift vouchers",
+      "cta": "Discover breathwork",
+      "imageAlt": "Breathwork – the connection through breath, with Sarah & Johannes"
     }
   },
   "retreats": {
@@ -721,6 +730,232 @@
       "secondary": "About the meditation →"
     }
   },
+  "breathwork": {
+    "hero": {
+      "eyebrow": "New at Soulwayo",
+      "headline": "Online Breathwork & Conscious Coaching",
+      "tagline": "Two hearts. Two approaches. One beautiful journey back to yourself.",
+      "with": "With Sarah & Johannes",
+      "facts": [
+        "60 minutes",
+        "Freely bookable",
+        "Live online"
+      ],
+      "cta": "Get in touch",
+      "imageAlt": "Breathwork – the connection through breath. Our weekly breathwork blend with Sarah & Johannes.",
+      "recommend": "Our recommendation: once a week, for deep and lasting transformation."
+    },
+    "intro": {
+      "eyebrow": "Beautiful souls",
+      "title": "Something new, created from our shared love",
+      "body": [
+        "We are so excited to share something new, created from our shared love for conscious living, authentic connection and personal growth.",
+        "We are now offering Online Breathwork & Conscious Coaching, bringing together conscious breathing, psychological and spiritual self-exploration, and mindful body awareness.",
+        "Once a week, 60 minutes, from the comfort of your own home."
+      ],
+      "whyTitle": "Why this combination, especially today?",
+      "why": [
+        "Because we seem to find time for everything except ourselves.",
+        "We work, organise, plan, care for others and constantly move from one responsibility to the next.",
+        "But when do we truly stop and ask ourselves how we feel?",
+        "Coaching helps you recognise your patterns. Breathwork invites you to reconnect with your body and emotions.",
+        "Together, they offer a beautiful opportunity to slow down, become more present and create space for conscious change."
+      ]
+    },
+    "benefits": {
+      "title": "What our sessions may support",
+      "items": [
+        "Greater relaxation and inner calm",
+        "A more mindful relationship with stress and emotions",
+        "Awareness of limiting beliefs and recurring patterns",
+        "Increased self-confidence and self-understanding",
+        "Healthier personal boundaries",
+        "Deeper connection with yourself and others",
+        "More presence, compassion and emotional openness"
+      ]
+    },
+    "nervous": {
+      "eyebrow": "Breathwork · the breath that brings you back to balance",
+      "title": "The nervous system states",
+      "subtitle": "Your nervous system, your inner map. How do you feel today?",
+      "states": [
+        {
+          "name": "Dysregulated",
+          "tag": "Overwhelmed & unstable",
+          "words": [
+            "anxious",
+            "tense",
+            "irritable",
+            "on edge",
+            "restless",
+            "racing mind",
+            "easily overwhelmed"
+          ]
+        },
+        {
+          "name": "Protective",
+          "tag": "High alert & coping",
+          "words": [
+            "stuck in stress",
+            "masking",
+            "on autopilot",
+            "shutting down",
+            "mentally checked out",
+            "distracted"
+          ]
+        },
+        {
+          "name": "Regulating",
+          "tag": "Returning to balance",
+          "words": [
+            "trying",
+            "learning",
+            "breathing",
+            "creating space",
+            "being patient",
+            "noticing"
+          ]
+        },
+        {
+          "name": "Regulated",
+          "tag": "Safe, present & alive",
+          "words": [
+            "fulfilled",
+            "inspired",
+            "thriving",
+            "vibrant",
+            "authentic",
+            "grateful",
+            "curious",
+            "confident",
+            "balanced"
+          ]
+        }
+      ],
+      "helpsTitle": "Breathwork helps you to…",
+      "helps": [
+        "calm your nervous system",
+        "release stress & tension",
+        "let go of stored emotions",
+        "find inner safety & clarity",
+        "return to balance & presence",
+        "strengthen your resilience & energy"
+      ],
+      "summary": "Breathwork guides you from stress and overwhelm back to regulation, clarity and inner strength.",
+      "pillars": [
+        "Breathe",
+        "Release",
+        "Heal",
+        "Connect",
+        "Grow"
+      ]
+    },
+    "ways": {
+      "eyebrow": "And the beautiful part?",
+      "title": "You choose how you want to experience it",
+      "items": [
+        {
+          "title": "Individually",
+          "subtitle": "A moment just for you",
+          "body": [
+            "Give yourself permission to slow down, reconnect with your inner world and dedicate one beautiful hour entirely to yourself."
+          ]
+        },
+        {
+          "title": "As a couple",
+          "subtitle": "Reconnect beyond everyday life",
+          "body": [
+            "How often do we love one another deeply, yet barely find time to truly connect? Between work, children, responsibilities and everyday routines, meaningful moments together can become rare.",
+            "Imagine giving yourselves one hour to pause, breathe, listen and simply be present with each other. Not to fix one another. Not to become perfect. But to create space for genuine connection."
+          ]
+        },
+        {
+          "title": "As a family",
+          "subtitle": "Create moments that matter",
+          "body": [
+            "Family life can be beautiful, busy and sometimes overwhelming. A shared breathing and mindfulness experience can offer an opportunity to slow down, reconnect and enjoy meaningful time together.",
+            "Sessions are adapted to the ages and individual needs of everyone participating."
+          ]
+        },
+        {
+          "title": "With friends",
+          "subtitle": "Share something meaningful",
+          "body": [
+            "Why not replace an ordinary get-together with an experience that nurtures presence, connection and personal growth?",
+            "Invite your best friend, your closest circle or a small group of people you love. Breathe together, reflect together and create a beautiful shared memory."
+          ]
+        }
+      ]
+    },
+    "prices": {
+      "eyebrow": "Sessions & prices",
+      "title": "60 minutes · live online",
+      "options": [
+        {
+          "name": "1 person",
+          "note": "Private journey",
+          "price": "CHF 180"
+        },
+        {
+          "name": "Couple",
+          "note": "Conscious connection",
+          "price": "CHF 222"
+        },
+        {
+          "name": "Family",
+          "note": "Family connection · up to 4 people",
+          "price": "CHF 250"
+        },
+        {
+          "name": "Private group of friends",
+          "note": "3–6 people",
+          "price": "CHF 333"
+        },
+        {
+          "name": "Open community group",
+          "note": "From 5 people · per person",
+          "price": "CHF 39"
+        }
+      ],
+      "extras": [
+        {
+          "name": "Welcome session",
+          "note": "CHF 111"
+        },
+        {
+          "name": "10-session card",
+          "note": "CHF 1’555"
+        },
+        {
+          "name": "Gift vouchers",
+          "note": "Available"
+        }
+      ],
+      "imageAlt": "Online Breathwork & Conscious Coaching with Sarah & Johannes – price list",
+      "bookable": "Online · individually bookable at any time"
+    },
+    "gift": {
+      "eyebrow": "Give the gift of presence",
+      "title": "Gift vouchers",
+      "body": [
+        "Our online sessions are also available as gift vouchers. A thoughtful gift for your partner, family, best friend or someone who deserves a meaningful moment of care.",
+        "Because sometimes the most beautiful gift isn't something we can hold in our hands."
+      ],
+      "quote": "It's time. Presence. Connection. Love."
+    },
+    "online": {
+      "eyebrow": "Online",
+      "title": "Join from anywhere in the world",
+      "body": "All you need is a quiet, comfortable space, a stable internet connection and the willingness to give yourself or your loved ones this special hour."
+    },
+    "closing": {
+      "quote": "Perhaps the greatest gift we can give ourselves isn't more time in life, but more life in the time we share.",
+      "body": "If you feel called to experience this journey, individually or together with people you love, simply send us a message. We would love to welcome you.",
+      "motto": "Breathe together. Feel together. Grow together.",
+      "signoff": "With love, Sarah & Johannes ♡",
+      "cta": "Send us a message"
+    }
+  },
   "shop": {
     "hero": {
       "eyebrow": "Soulwayo Shop",
@@ -944,7 +1179,8 @@
       "interest5": "Soulwayo Festival",
       "interest6": "Something else",
       "message": "Message",
-      "submit": "Send message"
+      "submit": "Send message",
+      "interest7": "Online Breathwork & Coaching"
     },
     "success": {
       "title": "Thank you.",
@@ -975,6 +1211,22 @@
     "success": {
       "title": "Request received.",
       "body": "We'll review your booking request and get back to you soon with availability and next steps."
+    }
+  },
+  "notices": {
+    "order": {
+      "eyebrow": "Last orders this year",
+      "title": "Order now, until 14 December",
+      "body": "Our Schoggi (chocolate) and our Green Fine Matrix Medicine can be ordered until 14 December. After that, no more orders for this year.",
+      "cta": "Place an order",
+      "imageAlt": "Soulwayo Schoggi chocolate and Green Fine Matrix Medicine capsules: order until 14 December"
+    },
+    "holiday": {
+      "eyebrow": "We are on holiday",
+      "title": "17 December to 3 January",
+      "body": "During this time we are not available.",
+      "emergencyTitle": "Emergency",
+      "emergency": "For urgent matters, please mark your message with “Emergency”. We will then lovingly refer you to trusted therapists in our network."
     }
   }
 }

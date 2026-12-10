@@ -13,6 +13,7 @@ const INTEREST_KEYS = [
   "interest3",
   "interest4",
   "interest5",
+  "interest7",
   "interest6",
 ] as const;
 

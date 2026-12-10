@@ -234,6 +234,38 @@
   text-decoration: none;
 }
 
+/* Seven items: tighten between the mobile breakpoint and wide screens */
+.navLink,
+.contactLink {
+  white-space: nowrap;
+}
+
+@media (max-width: 1180px) {
+  .nav {
+    padding-left: 4vw;
+    padding-right: 4vw;
+  }
+  .desktopNav {
+    gap: 22px;
+  }
+  .navLink,
+  .contactLink {
+    font-size: 13px;
+    letter-spacing: 0.14em;
+  }
+}
+
+@media (max-width: 1020px) {
+  .desktopNav {
+    gap: 16px;
+  }
+  .navLink,
+  .contactLink {
+    font-size: 12px;
+    letter-spacing: 0.1em;
+  }
+}
+
 @media (max-width: 900px) {
   .desktopNav {
     display: none !important;
