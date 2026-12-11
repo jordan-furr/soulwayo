@@ -10,7 +10,6 @@ import {
   SaltRitual,
   ShopContactStrip,
 } from "@/components/shop/Shop";
-import { NoticeBand, OrderDeadlineNotice } from "@/components/notices/Notices";
 
 export default async function ShopPage({
   params,
@@ -25,9 +24,6 @@ export default async function ShopPage({
       <Nav />
       <main>
         <ShopHero />
-        <NoticeBand>
-          <OrderDeadlineNotice />
-        </NoticeBand>
         <SacredNights />
         <HolySalt />
         <SacredEarthCollection id="collection" />

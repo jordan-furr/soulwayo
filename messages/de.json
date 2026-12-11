@@ -1213,13 +1213,6 @@
     }
   },
   "notices": {
-    "order": {
-      "eyebrow": "Letzte Bestellungen für dieses Jahr",
-      "title": "Jetzt bestellen, bis zum 14. Dezember",
-      "body": "Unsere Schoggi und unsere Grüne feine Matrix Medizin können bis zum 14. Dezember bestellt werden. Danach nichts mehr für dieses Jahr.",
-      "cta": "Jetzt bestellen",
-      "imageAlt": "Soulwayo Schoggi und Grüne feine Matrix Medizin Kapseln: bestellen bis zum 14. Dezember"
-    },
     "holiday": {
       "eyebrow": "Wir sind in den Ferien",
       "title": "17. Dezember bis 3. Januar",

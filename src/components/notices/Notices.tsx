@@ -1,38 +1,9 @@
 import { useTranslations } from "next-intl";
-import { Link } from "@/i18n/navigation";
-import Image from "next/image";
 import Reveal from "@/components/Reveal";
-import schoggiImg from "../../../public/images/schoggi-matrix-order.webp";
 import styles from "./Notices.module.css";
 
 // Seasonal notices. Remove from the pages once the dates have passed
-// (order deadline 14 Dec, holiday 17 Dec – 3 Jan).
-
-export function OrderDeadlineNotice({ showCta = true }: { showCta?: boolean }) {
-  const t = useTranslations("notices.order");
-  return (
-    <Reveal className={`${styles.card} ${styles.order}`}>
-      <a href={schoggiImg.src} target="_blank" rel="noopener noreferrer" className={styles.orderImage}>
-        <Image
-          src={schoggiImg}
-          alt={t("imageAlt")}
-          className={styles.orderImg}
-          sizes="(max-width: 520px) 80vw, 320px"
-        />
-      </a>
-      <div>
-        <div className={styles.eyebrow}>{t("eyebrow")}</div>
-        <h2 className={styles.title}>{t("title")}</h2>
-        <p className={styles.body}>{t("body")}</p>
-        {showCta && (
-          <Link href="/shop/order" className={styles.cta}>
-            {t("cta")}
-          </Link>
-        )}
-      </div>
-    </Reveal>
-  );
-}
+// (holiday 17 Dec – 3 Jan).
 
 export function HolidayNotice() {
   const t = useTranslations("notices.holiday");
@@ -49,19 +20,16 @@ export function HolidayNotice() {
   );
 }
 
-// Both side by side, for the home page.
+// Holiday notice in its own band, for the home page.
 export function SeasonalNotices() {
   return (
-    <section className={styles.band}>
-      <div className={styles.pair}>
-        <OrderDeadlineNotice />
-        <HolidayNotice />
-      </div>
-    </section>
+    <NoticeBand>
+      <HolidayNotice />
+    </NoticeBand>
   );
 }
 
-// Single notice in its own band (shop, contact).
+// Single notice in its own band (home, contact).
 export function NoticeBand({
   children,
   underNav = false,
